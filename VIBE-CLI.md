@@ -13,6 +13,8 @@ relace/instant-apply
 morphllm/morph-v2
 inception/mercury-coder
 ```
+# auggie
+
 # codex
 
 # cursor
